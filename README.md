@@ -20,4 +20,8 @@ git config --local vault.remote https://github.com/TooruTW/learning-map-obsidian
 
 首次提交包含收件匣、知識筆記、範本、首頁及 AI 規則。日記、專案、解法、生活、附件與 Obsidian 設定預設留在本機。Git 不保存空資料夾。
 
-課後只自動提交已追蹤的當科三份管理文件。新教材或其他變更需另行檢查提交。換機前確認推送成功，避免兩台電腦同時上課。詳見 [課堂同步與衝突處理](.ai/git.md)。
+私人資料請放在本機 `80-Private/` 的 Inbox、Work 或 Personal 子目錄。新電腦上按需建立，這些資料不會隨 Git 備份。公開的 00-Inbox 只放可公開的內容。
+
+從 [學習總覽](Learning%20Map.md) 查看各科進度。Obsidian 啟用 Bases 後可直接顯示表格。共用教學方式見 [學習偏好](.ai/learner.md)。
+
+一般課後由 finish 同步當科進度、紀錄和評量。另有確認可公開的當堂教材或字卡時，使用 publish-lesson 逐一指定，同時提交進度。換機前確認推送成功，避免兩台電腦同時上課。詳見 [課堂同步與衝突處理](.ai/git.md)。
