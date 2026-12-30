@@ -2,26 +2,18 @@
 
 在 Obsidian 開啟這個資料夾，從 Home.md 開始。在能讀取 AGENTS.md 或 CLAUDE.md 且能執行 Git 的 AI 中說「繼續教我 iOS」，下課時說「今天到這裡」。直接關閉視窗不會觸發存檔。
 
-## 第一次連線
-
-建立空白的 GitHub 私人儲存庫，確認已登入 Git，檢查首次提交的檔案及內容。以下 URL 請換成自己的私人庫網址，不要嵌入憑證。
-
-```sh
-git remote add origin https://github.com/OWNER/REPO.git
-git push -u origin main
-git config --local vault.remote https://github.com/OWNER/REPO.git
-```
+本儲存庫公開。請勿在筆記中加入真實帳密、個資或公司機密。忽略規則不會隱藏已追蹤的內容。
 
 ## 換電腦
 
 安裝 Git 並登入同一帳號，在父資料夾執行下列指令。用 Obsidian 開啟複製下來的 OBDB 資料夾。每台電腦只需設定一次。
 
 ```sh
-git clone https://github.com/OWNER/REPO.git OBDB
+git clone https://github.com/TooruTW/learning-map-obsidian.git OBDB
 cd OBDB
 git config --local user.name "OBDB Learner"
 git config --local user.email learner@localhost
-git config --local vault.remote https://github.com/OWNER/REPO.git
+git config --local vault.remote https://github.com/TooruTW/learning-map-obsidian.git
 ```
 
 ## 同步範圍

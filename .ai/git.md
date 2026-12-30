@@ -1,5 +1,7 @@
 # 課堂同步
 
+此庫公開。寫入前移除真實帳密、個資、公司內部資料及未公開程式碼。檢查差異時也要看正文，腳本只能辨識部分常見憑證格式。
+
 在 Vault 根目錄執行。macOS 使用 `sh .ai/sync.sh start`，Windows PowerShell 使用 `& 'C:\Program Files\Git\bin\sh.exe' .ai/sync.sh start`。每次確認退出碼為 0。
 
 1. 開課或新對話接續時，先執行 `start`。成功後重讀規則、進度和評量，記住本次同步的 HEAD。不要在每次問答時重新同步。
