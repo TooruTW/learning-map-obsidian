@@ -37,6 +37,5 @@ views:
 ## 課程入口
 
 - [iOS 學習進度](03-Knowledge/iOS/iOS%20學習進度.md) · [[iOS 學習評量|評量]] · [[iOS 學習紀錄|紀錄]]
-- AI、Backend、Frontend、Testing 尚未建立進度頁。開課時使用 [[90-Templates/學習進度|學習進度範本]]，填入科目並保留 `type: progress`。
 
 GitHub 或未啟用 Obsidian 核心外掛 Bases 時，可直接從課程入口查看進度。
